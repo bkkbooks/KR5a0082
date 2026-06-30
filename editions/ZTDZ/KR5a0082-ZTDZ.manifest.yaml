@@ -1,0 +1,39 @@
+canonical_identifier: bkk:krp/KR5a0082/ZTDZ/v1
+canonical_location: https://kanripo.org/bkk/KR5a0082/ZTDZ/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 上清洞真元經五籍符
+  date: '2015-08-28 23:35:49.991823'
+  source:
+    repository: kanripo
+    path: KR5a0082
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+  edition:
+    short: ZTDZ
+    label: 【正統道藏・三家本】
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR5a0082_000-ZTDZ.yaml, hash: 'sha256:080d0469b39e46989b2e1265f8db66da6c822263094e2338016bb68a072b8117'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR5a0082_000-ZTDZ.markers.yaml, hash: 'sha256:cd5b834feb0013e22875693989804c1c6e670938132ca7986385a73c4bc3412c'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR5a0082_SJB_000-020166a
+    span:
+    - body
+    - 0
+    - 234
+  label: juan 000
+  type: section
+  level: 1
+hash: sha256:30517a07e72aacbddc712b2e4973e92c04e43ad00a8c7209eb8f6d1ba27f3695
